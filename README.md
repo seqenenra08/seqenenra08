@@ -1,65 +1,83 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Juan+David+%F0%9F%91%8B;Software+Engineer+%7C+AI+Evaluation;Full-stack+%E2%80%A2+Embedded+%E2%80%A2+Security;Open+source+contributor" alt="Typing intro" />
+<img src="./assets/terminal.svg" width="100%" alt="Animated terminal: Juan David Álvarez Mejía, Software Engineer. Focus: AI agent evaluation, full-stack, embedded and systems, learning cybersecurity." />
 
-<p>
-  <a href="https://www.linkedin.com/in/juan-david-alvarez-mejia-89489841b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=seqenenra08&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+<br/>
+
+<a href="https://www.linkedin.com/in/juan-david-alvarez-mejia-89489841b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Mines_Saint--Étienne-MSc-161b22?style=for-the-badge&labelColor=bc8cff" alt="MSc at Mines Saint-Étienne" />
+<img src="https://img.shields.io/badge/Open_to-AI_evaluation_·_SWE-161b22?style=for-the-badge&labelColor=3fb950" alt="Open to AI evaluation and SWE roles" />
 
 </div>
 
----
+<br/>
 
-### 👨‍💻 About me
+```ts
+const juan = {
+  role:      "Software Engineer",
+  studying:  "MSc Microelectronics & Computer Science @ Mines Saint-Étienne",
+  doing:     ["AI coding-agent evaluation", "full-stack apps", "open source"],
+  lowLevel:  ["process scheduling", "page replacement", "HPC in C"],
+  learning:  "cybersecurity, one open source PR at a time",
+};
+```
 
-- 🎓 MSc student in Microelectronics & Computer Science at **Mines Saint-Étienne** (France)
-- 🤖 I evaluate and review AI coding agents: transcripts, code quality, correctness and test coverage
-- 🛠️ I build full-stack web apps and work on systems / low-level topics (scheduling, memory management, HPC)
-- 🔐 Currently learning **cybersecurity** by contributing to open source security tools
-- 🌱 Contributing to open source projects in TypeScript and Python
+## 🔀 Shipped to open source
 
-### 🧰 Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,nodejs,nestjs,bun,prisma,python,fastapi,django,cpp,c,postgres,mongodb,docker,git,linux&perline=10" alt="Tech stack" />
-</p>
-
-### 🚀 Featured projects
-
-| Project | Description | Stack |
+| Project | What I did | Status |
 |---|---|---|
-| [avalanche-ai-agents-marketplace](https://github.com/seqenenra08/avalanche-ai-agents-marketplace) | Marketplace for AI agents on Avalanche | TypeScript |
-| [process-scheduling-simulator](https://github.com/seqenenra08/process-scheduling-simulator) | Simulator of CPU scheduling algorithms (FCFS, SJF, Round Robin…) | Python |
-| [page-replacement-algorithms](https://github.com/seqenenra08/page-replacement-algorithms) | Visualizer of page replacement algorithms (FIFO, LRU, Optimal) | TypeScript |
+| [**wemake-services/imgproxykit**](https://github.com/wemake-services/imgproxykit/pull/220) | Django Ninja integration: examples, integration tests and guide (+456 lines) | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git&logoColor=white) |
+| [**brekkylab/backlot**](https://github.com/brekkylab/backlot/pulls?q=is%3Apr+author%3Aseqenenra08) | Contribution to a local emulator for enterprise SaaS APIs | ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=git&logoColor=white) |
+| [**shadcn-labs/transition-kit**](https://github.com/shadcn-labs/transition-kit/pulls?q=is%3Apr+author%3Aseqenenra08) | Animated React components for shadcn/ui | ![in review](https://img.shields.io/badge/in_review-d29922?style=flat-square&logo=github&logoColor=white) |
+| [**UTDNebula/utd-trends**](https://github.com/UTDNebula/utd-trends/pulls?q=is%3Apr+author%3Aseqenenra08) | Course planning tool for students | ![in review](https://img.shields.io/badge/in_review-d29922?style=flat-square&logo=github&logoColor=white) |
 
-### 🌍 Open source contributions
+## 🧪 Things I built
 
-- [shadcn-labs/transition-kit](https://github.com/shadcn-labs/transition-kit/pulls?q=is%3Apr+author%3Aseqenenra08) — animated React components for shadcn/ui
-- [brekkylab/backlot](https://github.com/brekkylab/backlot/pulls?q=is%3Apr+author%3Aseqenenra08) — local emulator for enterprise SaaS APIs
-- [wemake-services/imgproxykit](https://github.com/wemake-services/imgproxykit/pulls?q=is%3Apr+author%3Aseqenenra08) — typed Python toolkit for imgproxy URLs
-- [UTDNebula/utd-trends](https://github.com/UTDNebula/utd-trends/pulls?q=is%3Apr+author%3Aseqenenra08) — course planning tool for students
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 📊 GitHub stats
+**[⚙️ process-scheduling-simulator](https://github.com/seqenenra08/process-scheduling-simulator)**
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seqenenra08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seqenenra08&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+CPU scheduling algorithms (FCFS, SJF, Round Robin…) simulated step by step.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=seqenenra08&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+`Python`
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seqenenra08&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
+</td>
+<td width="33%" valign="top">
 
-### 🐍 Contribution snake
+**[🧠 page-replacement-algorithms](https://github.com/seqenenra08/page-replacement-algorithms)**
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seqenenra08/seqenenra08/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/seqenenra08/seqenenra08/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
-</p>
+FIFO, LRU and Optimal page replacement, visualized.
+
+`TypeScript`
+
+</td>
+<td width="33%" valign="top">
+
+**[🤖 avalanche-ai-agents-marketplace](https://github.com/seqenenra08/avalanche-ai-agents-marketplace)**
+
+A marketplace for AI agents on Avalanche.
+
+`TypeScript`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Toolbox
+
+| Frontend | Backend | Systems | Tooling |
+|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite&perline=3" alt="TypeScript, React, Next.js, Tailwind, Vite" /> | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,bun,python,fastapi,django&perline=3" alt="Node.js, NestJS, Bun, Python, FastAPI, Django" /> | <img src="https://skillicons.dev/icons?i=c,cpp,linux&perline=3" alt="C, C++, Linux" /> | <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,docker,git&perline=3" alt="PostgreSQL, MongoDB, Prisma, Docker, Git" /> |
+
+## 🐍 Eating my contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seqenenra08/seqenenra08/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/seqenenra08/seqenenra08/output/github-snake.svg" alt="Snake animation eating the contribution graph" />
+</picture>
+
+<div align="center">
+<sub>‹/› built one commit at a time</sub>
+</div>
